@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kimya Lab AI — İnteraktiv Tədris Platforması</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1>Kimya Lab AI</h1>
+        <p>7-ci (I+II birləşdirilmiş) və 8-ci sinif · PDF-siz mətn, Simulyator və AI-Müəllim</p>
+      </div>
+    </div>
+    <div class="controls">
+      <select id="gradeFilter" aria-label="Sinif seçimi">
+        <option value="all">Bütün siniflər (7–8)</option>
+        <option value="7">7-ci sinif (I+II hissə)</option>
+        <option value="8">8-ci sinif</option>
+      </select>
+      <button id="themeToggle" type="button">Tema</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel sidebar">
+      <div class="panel-head">
+        <h2>Mövzular</h2>
+        <span id="masteryBadge" class="pill">Ustalığı: 0%</span>
+      </div>
+      <div id="topicList" class="topic-list"></div>
+      <div class="mistakes-box">
+        <div class="panel-head">
+          <h3>Səhv dəftəri</h3>
+          <button id="clearMistakes" type="button" class="btn-ghost">Təmizlə</button>
+        </div>
+        <ul id="mistakesList"></ul>
+      </div>
+    </aside>
+
+    <section class="panel center">
+      <div id="lessonCard" class="lesson-card"></div>
+
+      <div class="sim-box">
+        <div class="panel-head">
+          <h2>Laboratoriya / Reaksiya Simulyatoru</h2>
+          <span class="pill">İnteraktiv Lab</span>
+        </div>
+        <div class="sim-grid">
+          <div>
+            <label for="chemA">1-ci maddə</label>
+            <select id="chemA">
+              <option value="acid">Turşu (HCl)</option>
+              <option value="carb">Karbonat (Na₂CO₃)</option>
+              <option value="sand">Qum</option>
+              <option value="cuo">Mis(II) oksid (CuO)</option>
+            </select>
+          </div>
+          <div>
+            <label for="chemB">2-ci maddə</label>
+            <select id="chemB">
+              <option value="base">Əsas (NaOH)</option>
+              <option value="acid">Turşu (HCl)</option>
+              <option value="water">Su</option>
+              <option value="ind">İndikator</option>
+            </select>
+          </div>
+          <div>
+            <label for="heatRange">Qızdırma: <span id="heatVal">25°C</span></label>
+            <input id="heatRange" type="range" min="20" max="100" value="25" />
+          </div>
+        </div>
+        <button id="runSimBtn" type="button" class="btn-primary">Qarışdır və Yoxla</button>
+        <div class="sim-result">
+          <div class="flask">
+            <div id="liquid" class="liquid">Hazır</div>
+          </div>
+          <div class="sim-info">
+            <div id="simType" class="pill">Nəticə gözlənilir</div>
+            <p id="simObs">İki maddə seçib “Qarışdır və Yoxla” düyməsinə basın.</p>
+            <p id="simEq" class="mono"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel chat-panel">
+      <div class="panel-head">
+        <h2>AI-Müəllim (Yazılı)</h2>
+        <select id="modeSelect">
+          <option value="explain">İzah</option>
+          <option value="mcq">Variantlı sual</option>
+          <option value="open">Açıq sual</option>
+        </select>
+      </div>
+      <div id="chatMessages" class="chat-messages"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Sualını və ya açıq cavabını yaz..." required />
+        <button type="submit" class="btn-primary">Göndər</button>
+      </form>
+      <small class="hint">Qeyd: `/api/tutor-chat` qoşulmadıqda daxili mövzu bazası ilə işləyir.</small>
+    </aside>
+  </main>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
