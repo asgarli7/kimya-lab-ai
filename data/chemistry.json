@@ -1,1 +1,185 @@
-
+[
+  {
+    "id": "chem-7-intro",
+    "subject": "Kimya",
+    "grade": "7 (I–II hissə birləşdirilmiş)",
+    "part": "I hissə",
+    "section": "Giriş",
+    "title": "Kimya nəyi öyrənir və laboratoriya təhlükəsizliyi",
+    "summary": "Kimya maddələrin tərkibini, quruluşunu, xassələrini və çevrilmələrini öyrənən elm sahəsidir. Laboratoriyada qoruyucu eynək, xalat və müəllim nəzarəti vacibdir.",
+    "key_terms": [
+      "maddə",
+      "çevrilmə",
+      "təhlükəsizlik"
+    ],
+    "mcq": {
+      "question": "Laboratoriyada naməlum məhlulun iyini yoxlamaq üçün nə etmək doğrudur?",
+      "options": [
+        "Birbaşa burunu kolbaya yaxınlaşdırmaq",
+        "Əllə hava axını yönləndirərək ehtiyatla yoxlamaq",
+        "Dadına baxmaq",
+        "Qızdırıb buxarını tənəffüs etmək"
+      ],
+      "answer_index": 1,
+      "explanation": "Qaz və buxarları birbaşa iyləmək təhlükəlidir; əllə yüngül axın yaradılır."
+    },
+    "open_question": "Laboratoriyada şüşə qab qırılanda və ya turşu töküləndə ilk addım nə olmalıdır?"
+  },
+  {
+    "id": "chem-7-elements",
+    "subject": "Kimya",
+    "grade": "7 (I–II hissə birləşdirilmiş)",
+    "part": "I hissə",
+    "section": "Bölmə 1: Kimyəvi elementlər",
+    "title": "Kimyəvi elementlər və simvollar",
+    "summary": "Kimyəvi element eyni növ atomlardan təşkil olunur. Simvollar latın adlarına əsaslanır (məsələn, H, O, N, C, Fe, Cu, Na).",
+    "key_terms": [
+      "atom",
+      "simvol",
+      "indeks"
+    ],
+    "mcq": {
+      "question": "Hansı simvol Dəmir elementinə uyğundur?",
+      "options": [
+        "Fe",
+        "Cu",
+        "Na",
+        "Cl"
+      ],
+      "answer_index": 0,
+      "explanation": "Dəmirin latınca adı Ferrum-dur, simvolu Fe-dir."
+    },
+    "open_question": "H2O formulunda '2' indeksi nəyi göstərir?"
+  },
+  {
+    "id": "chem-7-atom",
+    "subject": "Kimya",
+    "grade": "7 (I–II hissə birləşdirilmiş)",
+    "part": "I hissə",
+    "section": "Bölmə 2: Atomun quruluşu",
+    "title": "Nüvə, proton, neytron və elektron",
+    "summary": "Atomun mərkəzində proton (+) və neytron (0) olan nüvə, ətrafında isə elektron (-) örtüyü yerləşir. Neytral atomda proton sayı elektron sayına bərabərdir.",
+    "key_terms": [
+      "proton",
+      "neytron",
+      "elektron"
+    ],
+    "mcq": {
+      "question": "Atomun nüvəsində hansı zərrəciklər yerləşir?",
+      "options": [
+        "Yalnız elektronlar",
+        "Proton və neytronlar",
+        "Yalnız protonlar",
+        "Elektron və neytronlar"
+      ],
+      "answer_index": 1,
+      "explanation": "Nüvə müsbət yüklü protonlardan və yüksüz neytronlardan ibarətdir."
+    },
+    "open_question": "Neytral atomda protonların sayı 12 olarsa, elektronların sayı neçə olar və niyə?"
+  },
+  {
+    "id": "chem-7-compounds",
+    "subject": "Kimya",
+    "grade": "7 (I–II hissə birləşdirilmiş)",
+    "part": "I hissə",
+    "section": "Bölmə 3: Kimyəvi birləşmələr",
+    "title": "Kimyəvi birləşmələr və formullar",
+    "summary": "Müxtəlif element atomlarının müəyyən nisbətdə birləşməsi ilə mürəkkəb maddələr (birləşmələr) yaranır.",
+    "key_terms": [
+      "birləşmə",
+      "molekul",
+      "nisbət"
+    ],
+    "mcq": {
+      "question": "Aşağıdakılardan hansı kimyəvi birləşmədir?",
+      "options": [
+        "O2",
+        "H2O",
+        "N2",
+        "Cl2"
+      ],
+      "answer_index": 1,
+      "explanation": "H2O hidrogen və oksigen atomlarından ibarət mürəkkəb maddədir."
+    },
+    "open_question": "Bəsit maddə ilə mürəkkəb maddənin əsas fərqini öz sözlərinlə izah et."
+  },
+  {
+    "id": "chem-7-mixtures",
+    "subject": "Kimya",
+    "grade": "7 (I–II hissə birləşdirilmiş)",
+    "part": "I + II hissə",
+    "section": "Bölmə 4–5: Qarışıqlar və ayrılma üsulları",
+    "title": "Homogen/heterogen qarışıqlar və ayrılma",
+    "summary": "Qarışıqlarda maddələr öz xassələrini saxlayır. Süzmə, çökdürmə, buxarlandırma və maqnitlə ayırma fiziki üsullardır.",
+    "key_terms": [
+      "süzmə",
+      "buxarlandırma",
+      "heterogen"
+    ],
+    "mcq": {
+      "question": "Qum və su qarışığını ayırmaq üçün ən uyğun üsul hansıdır?",
+      "options": [
+        "Süzmə",
+        "Elektroliz",
+        "Yandırma",
+        "Neytrallaşma"
+      ],
+      "answer_index": 0,
+      "explanation": "Qum suda həll olmur, ona görə süzgəc kağızı ilə ayrılır."
+    },
+    "open_question": "Duzlu sudan xörək duzunu geri almaq üçün hansı üsuldan istifadə edərsən?"
+  },
+  {
+    "id": "chem-7-reactions",
+    "subject": "Kimya",
+    "grade": "7 (I–II hissə birləşdirilmiş)",
+    "part": "II hissə",
+    "section": "Bölmə 6–7: Reaksiyalar, turşular və əsaslar",
+    "title": "Kimyəvi reaksiyaların əlamətləri və neytrallaşma",
+    "summary": "Rəng dəyişməsi, qaz ayrılması, çöküntü və istilik reaksiyanın əlamətləridir. Turşu + Əsas -> Duz + H2O.",
+    "key_terms": [
+      "neytrallaşma",
+      "indikator",
+      "qaz"
+    ],
+    "mcq": {
+      "question": "Turşu və əsasın qarşılıqlı təsiri nə adlanır?",
+      "options": [
+        "Süzmə",
+        "Neytrallaşma",
+        "Sublimasiya",
+        "Diffuziya"
+      ],
+      "answer_index": 1,
+      "explanation": "Turşu və əsas reaksiyaya girərək duz və su əmələ gətirir."
+    },
+    "open_question": "Karbonata turşu əlavə edildikdə hansı qaz ayrılır və bunu necə müşahidə edirsən?"
+  },
+  {
+    "id": "chem-8-periodic",
+    "subject": "Kimya",
+    "grade": "8",
+    "part": "Tam kurs",
+    "section": "Bölmə 1–2: Dövri qanun və əsas siniflər",
+    "title": "Dövri sistem, oksidlər, əsaslar, turşular və duzlar",
+    "summary": "Elementlərin xassələri dövri sistemdə dövr və qrup üzrə dəyişir. Əsas qeyri-üzvi siniflər: oksidlər, əsaslar, turşular, duzlar.",
+    "key_terms": [
+      "dövr",
+      "qrup",
+      "oksid",
+      "duz"
+    ],
+    "mcq": {
+      "question": "Hansı birləşmə oksid sinfinə aiddir?",
+      "options": [
+        "NaOH",
+        "HCl",
+        "CaO",
+        "NaCl"
+      ],
+      "answer_index": 2,
+      "explanation": "CaO kalsium oksiddir (iki elementdən biri oksigendir)."
+    },
+    "open_question": "Amfoter oksid nədir və bir nümunə göstər?"
+  }
+]
